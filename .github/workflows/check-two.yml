@@ -1,0 +1,7 @@
+name: second check
+on: pull_request
+jobs:
+  slow-check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: '[ "${{ github.event.action }}" = "reopened" ] || { echo "fails until reopened"; exit 1; }'
