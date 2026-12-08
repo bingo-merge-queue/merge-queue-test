@@ -3,7 +3,7 @@ on:
   pull_request:
   merge_group:
 jobs:
-  slow-check:
+  slow-check-renamed:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Waiting so the PR sits in the queue for a while"; sleep 60
