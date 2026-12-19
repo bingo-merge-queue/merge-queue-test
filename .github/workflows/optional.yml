@@ -1,0 +1,8 @@
+name: optional
+on:
+  pull_request:
+jobs:
+  optional-slow:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "A check the branch does not require, still running"; sleep 600
