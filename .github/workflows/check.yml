@@ -6,4 +6,4 @@ jobs:
   slow-check:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Waiting so the PR sits in the queue for a while"; sleep 60
+      - run: echo "Failing on purpose (0465 toast test)"; sleep 20; exit 1
